@@ -1,5 +1,10 @@
 Welcome to the OEMock wiki!
 
+Installation and Usage Instructions
+--------------------------
+* [Installation Instructions](wiki/Install)
+* [Basic Usage Instructions](wiki/BasicUsage)
+
 Class Documentation
 ---------------
 * [OEMock class](wiki/OEMock)
