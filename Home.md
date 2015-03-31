@@ -2,9 +2,9 @@ Welcome to the OEMock wiki!
 
 Class Documentation
 ---------------
-* [OEMock class](wiki/Classes/OEMock)
-* [Stub class](wiki/Classes/Stub)
-* [Mock class](wiki/Classes/Mock)
+* [OEMock class](wiki/OEMock)
+* [Stub class](wiki/Stub)
+* [Mock class](wiki/Mock)
 
 Examples
 ------
