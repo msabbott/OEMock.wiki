@@ -22,15 +22,13 @@ Stub test doubles can be created using the static class methods `OEMock:StubProc
  * *N.B.* Ensure that the file name is a relative path file name from the PROPATH.
   * For example: `OEMock:StubClass('Billing/TaxCalculator.cls).` not `OEMock:StubClass('c:/myapp/Billing/TaxCalculator.cls').` (assuming 'c:/myapp/' is on the PROPATH.)
 * Each method will return an object of type `OEMock.Stub`.
-
-Output parameter values can be specified using the methods:
-* SetProcedureOutputParameterValue
-* SetFunctionOutputParameterValue
-* SetMethodOutputParameterValue
-* SetFunctionReturnValue
-* SetMethodReturnValue
-
-Details of these methods can be found in the [class reference](wiki/Stub) for the [Stub](wiki/Stub) class.
-
+* Output parameter values for a method, procedure or function can be specified using the methods:
+ * SetProcedureOutputParameterValue
+ * SetFunctionOutputParameterValue
+ * SetMethodOutputParameterValue
+ * SetFunctionReturnValue
+ * SetMethodReturnValue
+* Details of these methods can be found in the [class reference](wiki/Stub) for the [Stub](wiki/Stub) class.
+ 
 Mock Test Doubles
 -------------
