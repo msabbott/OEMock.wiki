@@ -32,3 +32,29 @@ Stub test doubles can be created using the static class methods `OEMock:StubProc
  
 Mock Test Doubles
 -------------
+Mock test doubles can be created using the static class methods `OEMock:MockProcedure().` and `OEMock:MockClass().`
+* Each method accepts one character input, giving the file name to be Mocked.
+ * *N.B.* Ensure that the file name is a relative path file name from the PROPATH.
+  * For example: `OEMock:MockClass('Billing/TaxCalculator.cls).` not `OEMock:MockClass('c:/myapp/Billing/TaxCalculator.cls').` (assuming 'c:/myapp/' is on the PROPATH.)
+* Each method will return an object of type `OEMock.Mock`.
+* Output parameter values for a method, procedure or function can be specified using the methods:
+ * SetProcedureOutputParameterValue
+ * SetFunctionOutputParameterValue
+ * SetMethodOutputParameterValue
+ * SetFunctionReturnValue
+ * SetMethodReturnValue
+* Details of these methods can be found in the [class reference](wiki/Mock) for the [Mock](wiki/Mock) class.
+* Expectations can be added to Mocked methods, procedures or functions by calling the `Expect` method on a Mock object.
+ * This will return an object of type `OEMock.Expectation.Expectation`
+ * Use the following methods to set expectations regarding the number of times a method, procedure or function is called:
+  * CalledAtLeast(integer)
+   * Validates the number of times the method, function or procedure is called is more than or equal the value of the integer parameter.
+  * CalledAtMost(integer)
+   * Validates the number of times the method, function or procedure is called is less than or equal to the value of the integer parameter.
+  * CalledAtExactly(integer)
+   * Validates the number of times the method, function or procedure is called is exactly the value of the integer parameter.
+  * CalledOnlyOnce()
+   * Validates the number of times the method, function or procedure is exactly once.
+  * NeverCalled()
+   * Validates that the method, function or procedure is never called.
+ * Details of these methods can be found in the [class reference](wiki/Expectation) for the [Expectation](wiki/Expectation) class.
