@@ -58,3 +58,28 @@ Mock test doubles can be created using the static class methods `OEMock:MockProc
   * NeverCalled()
    * Validates that the method, function or procedure is never called.
  * Details of these methods can be found in the [class reference](wiki/Expectation) for the [Expectation](wiki/Expectation) class.
+ 
+Work Arounds for OpenEdge Limitations
+============================
+
+OEMock inpects objects by using a compiled XML-XREF file of the code file that you wish to produce a test double for. Due to limitations in the data that is exported into this file, certain objects cannot be identified from these files.
+
+Currently, the known list of items not exported is:
+* Temp-Tables
+ * Including all field and index definitions
+* Parameters defined in the Main Block of a procedure file.
+
+In order for test doubles to function correctly, it is important that these objects are defined in the generated test doubles. Unfortunately, this needs to be done by the code that creates the test double, before it is generated.
+
+Procedure Parameters
+----------------
+The following methods are available inside of any test double for defining parameters in the Main Block of a procedure file.
+* AddProcedureParameter(CHARACTER, CHARACTER, CHARACTER)
+* AddProcedureBufferParameter(CHARACTER, CHARACTER)
+* AddProcedureDataSetParameter(CHARACTER)
+
+Further details can be found in the class references for the [Stub](wiki/Stub) and [Mock](wiki/Mock) classes.
+
+Temp-Tables
+---------
+Defining temp-tables is not currently supported, but is raised as GitHub issue #8 for future enhancement.
