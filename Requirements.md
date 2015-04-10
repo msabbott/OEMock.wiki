@@ -9,3 +9,5 @@ OEMock has the following dependencies and requirements
 * OEUnit Testing Framework
  * Available from [https://github.com/CameronWills/OEUnit]
  * Tested against version 1.4 of the framework only, but should work with later or earlier versions.
+ * Follow the installation instructions for this framework.
+ * Ensure that this library is added to the PROPATH.
