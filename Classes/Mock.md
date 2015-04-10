@@ -6,6 +6,18 @@ The Mock class is used for creating a mock test double. A Mock object extends th
 Class Methods
 ----------
 
+**AssertIsSatisfied**()
+This method looks at all expectations that have been set on a Mock object, and asserts whether each expectation has been met. If not, an assertion error is raised for trapping by the OEUnit framework.
+
+Parameters:
+_None_
+
+OEMock.Expectation.Expectation **Expect**(INPUT methName AS CHARACTER)
+This method creates a new Expectation object, adds it to the list of expectations that a Mock object has, and returns the Expectation object so that expectation parameters can be set.
+
+Parameters:
+* methName (CHARACTER) - The name of the class method, procedure or function that the Mock object should assert the expectation on
+
 **SetFunctionOutputParameterValue**(INPUT funcName AS CHARACTER, INPUT paramName AS CHARACTER, INPUT paramReturnValue AS CHARACTER)
 This method sets the value of an output parameter in a named function
 
