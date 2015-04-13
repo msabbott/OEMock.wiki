@@ -20,16 +20,16 @@ Class Methods
 * `STATIC` `OEMock.Stub` StubClass(INPUT fname AS CHARACTER)
  * Creates an Stub test double for the class file name given in parameter `fname`.
   * Ensure that the path given in `fname` is a path relative to the `PROPATH` and not an absolute path.
- * Returns an object of type [OEMock.Stub](wiki/Stub)
+ * Returns an object of type [OEMock.Stub](Stub)
 * `STATIC` `OEMock.Stub` StubProcedure(INPUT fname AS CHARACTER)
  * Creates an Stub test double for the procedure file name given in parameter `fname`.
   * Ensure that the path given in `fname` is a path relative to the `PROPATH` and not an absolute path.
- * Returns an object of type [OEMock.Stub](wiki/Stub)
+ * Returns an object of type [OEMock.Stub](Stub)
 * `STATIC` `OEMock.Mock` MockClass(INPUT fname AS CHARACTER)
  * Creates an Mock test double for the class file name given in parameter `fname`.
   * Ensure that the path given in `fname` is a path relative to the `PROPATH` and not an absolute path.
- * Returns an object of type [OEMock.Mock](wiki/Mock)
+ * Returns an object of type [OEMock.Mock](Mock)
 * `STATIC` `OEMock.Mock` MockProcedure(INPUT fname AS CHARACTER)
  * Creates an Mock test double for the procedure file name given in parameter `fname`.
   * Ensure that the path given in `fname` is a path relative to the `PROPATH` and not an absolute path.
- * Returns an object of type [OEMock.Mock](wiki/Mock)
+ * Returns an object of type [OEMock.Mock](Mock)
