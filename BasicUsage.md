@@ -1,12 +1,12 @@
 Basic Usage
 =========
 
-* First, ensure that you have read and followed the [Installation instructions](wiki/Install) and that you have included the OEMock directory on your PROPATH.
+* First, ensure that you have read and followed the [Installation instructions](Install) and that you have included the OEMock directory on your PROPATH.
 * In each test class where you want to use OEMock, include the OEMock package:
 ```
 USING OEMock.*.
 ```
-* Use the `OEMock` static object inside your test class to create a [Mock](wiki/Mock) or [Stub](wiki/Stub) object.
+* Use the `OEMock` static object inside your test class to create a [Mock](Mock) or [Stub](Stub) object.
  * Further information on each of these classes is shown below
 * Once the test double object(s) has been created and configured, call the `Generate()` method once on each test double.
  * A temporary directory structure, with temporary files, will be created at this point, and placed at the front of the session's PROPATH.
@@ -28,7 +28,7 @@ Stub test doubles can be created using the static class methods `OEMock:StubProc
  * SetMethodOutputParameterValue
  * SetFunctionReturnValue
  * SetMethodReturnValue
-* Details of these methods can be found in the [class reference](wiki/Stub) for the [Stub](wiki/Stub) class.
+* Details of these methods can be found in the [class reference](Stub) for the [Stub](Stub) class.
  
 Mock Test Doubles
 -------------
@@ -43,7 +43,7 @@ Mock test doubles can be created using the static class methods `OEMock:MockProc
  * SetMethodOutputParameterValue
  * SetFunctionReturnValue
  * SetMethodReturnValue
-* Details of these methods can be found in the [class reference](wiki/Mock) for the [Mock](wiki/Mock) class.
+* Details of these methods can be found in the [class reference](Mock) for the [Mock](Mock) class.
 * Expectations can be added to Mocked methods, procedures or functions by calling the `Expect` method on a Mock object.
  * This will return an object of type `OEMock.Expectation.Expectation`
  * Use the following methods to set expectations regarding the number of times a method, procedure or function is called:
@@ -57,7 +57,7 @@ Mock test doubles can be created using the static class methods `OEMock:MockProc
    * Validates the number of times the method, function or procedure is exactly once.
   * NeverCalled()
    * Validates that the method, function or procedure is never called.
- * Details of these methods can be found in the [class reference](wiki/Expectation) for the [Expectation](wiki/Expectation) class.
+ * Details of these methods can be found in the [class reference](Expectation) for the [Expectation](Expectation) class.
  
 Work Arounds for OpenEdge Limitations
 ============================
@@ -78,7 +78,7 @@ The following methods are available inside of any test double for defining param
 * AddProcedureBufferParameter(CHARACTER, CHARACTER)
 * AddProcedureDataSetParameter(CHARACTER)
 
-Further details can be found in the class references for the [Stub](wiki/Stub) and [Mock](wiki/Mock) classes.
+Further details can be found in the class references for the [Stub](Stub) and [Mock](Mock) classes.
 
 Temp-Tables
 ---------

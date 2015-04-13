@@ -22,7 +22,7 @@ Class Methods
  * Parameter: nam (CHARACTER) - Specifies the name of the ProDataSet to create the parameter for.
 * `OEMock.Expectation.Expectation` Expect(INPUT methName AS CHARACTER)
  * This method creates a new Expectation object, adds it to the list of expectations that a Mock object has, and returns the Expectation object so that expectation parameters can be set.
- * Returns an object of type [OEMock.Expectation.Expecation](wiki/Expectation)
+ * Returns an object of type [OEMock.Expectation.Expecation](Expectation)
  * Parameter: methName (CHARACTER) - The name of the class method, procedure or function that the Mock object should assert the expectation on should be given in parameter `methName`.
 * `VOID` SetFunctionOutputParameterValue(INPUT funcName AS CHARACTER, INPUT paramName AS CHARACTER, INPUT paramReturnValue AS CHARACTER)
  * This method sets the value of an output parameter in a named function
