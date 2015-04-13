@@ -7,7 +7,19 @@ Class Methods
 ----------
 
 * `VOID` AssertIsSatisfied()
- * This method looks at all expectations that have been set on a Mock object, and asserts whether each expectation has been met. If not, an assertion error is raised for trapping by the OEUnit framework.
+ * This method looks at all expectations that have been set on a Mock object, and asserts whether each expectation has been met. If not, an assertion error is raised for trapping by the OEUnit framework.	
+* `VOID` AddProcedureParameter(INPUT paramType AS CHARACTER, INPUT nam AS CHARACTER, INPUT dType AS CHARACTER)
+ * This method specifies a parameter to be created in the Main Block of a procedure file, as a work-around for a known issue when extracting data from a procedure file (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
+ * Parameter: paramType (CHARACTER) - Specifies whether the parameter is an INPUT, OUTPUT or INPUT-OUTPUT parameter.
+ * Parameter: nam (CHARACTER) - Specifies the name of the parameter.
+ * Parameter: dType (CHARACTER) - Specifies the data type of the parameter.
+* `VOID` AddProcedureBufferParameter(INPUT nam AS CHARACTER, INPUT tabl AS CHARACTER)
+ * This method specifies a buffer parameter to be created in the Main Block of a procedure file, as a work-around for a known issue when extracting data from a procedure file (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
+ * Parameter: nam (CHARACTER) - Specifies the name of the parameter.
+ * Parameter: tabl (CHARACTER) - Specifies the name of the table to create the buffer parameter for.
+* `VOID` AddProcedureDataSetParameter(INPUT nam AS CHARACTER)
+ * This method specifies a ProDataSet parameter to be created in the Main Block of a procedure file, as a work-around for a known issue when extracting data from a procedure file (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
+ * Parameter: nam (CHARACTER) - Specifies the name of the ProDataSet to create the parameter for.
 * `OEMock.Expectation.Expectation` Expect(INPUT methName AS CHARACTER)
  * This method creates a new Expectation object, adds it to the list of expectations that a Mock object has, and returns the Expectation object so that expectation parameters can be set.
  * Returns an object of type [OEMock.Expectation.Expecation](wiki/Expectation)
@@ -35,3 +47,4 @@ Class Methods
  * Parameter: procName (CHARACTER) - The name of the procedure to set the output parameter value for
  * Parameter: paramName (CHARACTER) - The name of the output parameter to set
  * Parameter: paramReturnValue (CHARACTER) - The desired output value for the parameter
+ 

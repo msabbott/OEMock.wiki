@@ -5,7 +5,19 @@ The Stub class is used for creating a stub test double. This will provide the ba
 
 Class Methods
 ----------
-
+	
+* `VOID` AddProcedureParameter(INPUT paramType AS CHARACTER, INPUT nam AS CHARACTER, INPUT dType AS CHARACTER)
+ * This method specifies a parameter to be created in the Main Block of a procedure file, as a work-around for a known issue when extracting data from a procedure file (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
+ * Parameter: paramType (CHARACTER) - Specifies whether the parameter is an INPUT, OUTPUT or INPUT-OUTPUT parameter.
+ * Parameter: nam (CHARACTER) - Specifies the name of the parameter.
+ * Parameter: dType (CHARACTER) - Specifies the data type of the parameter.
+* `VOID` AddProcedureBufferParameter(INPUT nam AS CHARACTER, INPUT tabl AS CHARACTER)
+ * This method specifies a buffer parameter to be created in the Main Block of a procedure file, as a work-around for a known issue when extracting data from a procedure file (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
+ * Parameter: nam (CHARACTER) - Specifies the name of the parameter.
+ * Parameter: tabl (CHARACTER) - Specifies the name of the table to create the buffer parameter for.
+* `VOID` AddProcedureDataSetParameter(INPUT nam AS CHARACTER)
+ * This method specifies a ProDataSet parameter to be created in the Main Block of a procedure file, as a work-around for a known issue when extracting data from a procedure file (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
+ * Parameter: nam (CHARACTER) - Specifies the name of the ProDataSet to create the parameter for.
 * `VOID` SetFunctionOutputParameterValue(INPUT funcName AS CHARACTER, INPUT paramName AS CHARACTER, INPUT paramReturnValue AS CHARACTER)
  * This method sets the value of an output parameter in a named function
  * Parameter: funcName (CHARACTER) - The name of the function to set the output parameter value for
