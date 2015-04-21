@@ -18,6 +18,9 @@ Class Methods
 * `VOID` AddProcedureDataSetParameter(INPUT nam AS CHARACTER)
  * This method specifies a ProDataSet parameter to be created in the Main Block of a procedure file, as a work-around for a known issue when extracting data from a procedure file (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
  * Parameter: nam (CHARACTER) - Specifies the name of the ProDataSet to create the parameter for.
+* `VOID` AddTempTable(INPUT ttHandle AS HANDLE)
+ * This method specifies a handle to a temp-table which should be inserted into the Main Block or within the Class definition of the stubbed procedure file or class (see Work Arounds for OpenEdge Limitations in the [Basic Usage](BasicUsage) information).
+ * Parameter: ttHandle (HANDLE) - Specifies the handle of the temp-table to add. The temp-table, field and index details will be analysed and replicated in the stubbed file.
 * `VOID` SetFunctionOutputParameterValue(INPUT funcName AS CHARACTER, INPUT paramName AS CHARACTER, INPUT paramReturnValue AS CHARACTER)
  * This method sets the value of an output parameter in a named function
  * Parameter: funcName (CHARACTER) - The name of the function to set the output parameter value for

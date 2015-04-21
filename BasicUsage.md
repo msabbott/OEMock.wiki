@@ -82,4 +82,7 @@ Further details can be found in the class references for the [Stub](Stub) and [M
 
 Temp-Tables
 ---------
-Defining temp-tables is not currently supported, but is raised as GitHub issue #8 for future enhancement.
+The following methods are available inside of any test double for defining temp-tables within the Main Block of a procedure file, or within a Class declaration.
+* AddTempTable(HANDLE)
+
+Further details can be found in the class references for the [Stub](Stub) and [Mock](Mock) classes.
