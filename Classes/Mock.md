@@ -50,4 +50,7 @@ Class Methods
  * Parameter: procName (CHARACTER) - The name of the procedure to set the output parameter value for
  * Parameter: paramName (CHARACTER) - The name of the output parameter to set
  * Parameter: paramReturnValue (CHARACTER) - The desired output value for the parameter
- 
+
+Class Properties
+------------
+* `LOGICAL` CompileOnGenerate - If `TRUE`, the mocked file will be compiled whenever it is generated.
