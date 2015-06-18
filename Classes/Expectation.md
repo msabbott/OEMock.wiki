@@ -32,6 +32,7 @@ Class Methods
  * Parameter: Equal (LOGICAL) - When `TRUE`, indicates that the value of the parameter should match the value specified in ParamValue in order for it to be counted. When not `TRUE`, indicates that the value of the parameter should not match the value specified in ParamValue in order for it to be counted.
 * `VOID` WithParameterValue(INPUT ParamName AS CHARACTER, INPUT ParamValue AS CHARACTER)
  * This method specifies a method, function or procedure parameter value that should be encountered for calls to the method, function or procedure to be counted towards the overall expectation.
+ * Ensure that this method is only called on parameters that are of a inbuilt primitive type (e.g. CHARACTER, INTEGER, DATETIME-TZ, etc) and is not used for BUFFER, TABLE or DATASET parameters.
  * Parameter: ParamName (CHARACTER) - The name of the parameter to specify the value for. If a value for the parameter has already been specified, the value will be overwritten.
  * Parameter: ParamValue (CHARACTER) - The value of the parameter which should be encountered.
 * `VOID` WithParameterValueNot(INPUT ParamName AS CHARACTER, INPUT ParamValue AS CHARACTER)
