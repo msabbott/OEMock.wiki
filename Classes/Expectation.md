@@ -13,29 +13,29 @@ Class Methods
 ----------
 
 * `VOID` CalledAtLeast(INPUT numCalls AS INTEGER)
- * This method validates the number of times the method, function or procedure is called is more than or equal the value of the numCalls parameter.
- * Parameter: numCalls (INTEGER) - The number of times the call count should be validated against.
+  * This method validates the number of times the method, function or procedure is called is more than or equal the value of the numCalls parameter.
+  * Parameter: numCalls (INTEGER) - The number of times the call count should be validated against.
 * `VOID` CalledAtMost(INPUT numCalls AS INTEGER)
- * This method validates the number of times the method, function or procedure is called is less than or equal to the value of the numCalls parameter.
- * Parameter: numCalls (INTEGER) - The number of times the call count should be validated against.
+  * This method validates the number of times the method, function or procedure is called is less than or equal to the value of the numCalls parameter.
+  * Parameter: numCalls (INTEGER) - The number of times the call count should be validated against.
 * `VOID` CalledAtExactly(INPUT numCalls AS INTEGER)
- * This method validates the number of times the method, function or procedure is called is exactly the value of the numCalls parameter.
- * Parameter: numCalls (INTEGER) - The number of times the call count should be validated against.
+  * This method validates the number of times the method, function or procedure is called is exactly the value of the numCalls parameter.
+  * Parameter: numCalls (INTEGER) - The number of times the call count should be validated against.
 * `VOID` CalledOnlyOnce()
- * This method validates the number of times the method, function or procedure is is called is exactly once.
+  * This method validates the number of times the method, function or procedure is is called is exactly once.
 * `VOID` NeverCalled()
- * This method validates that the method, function or procedure is never called.
+  * This method validates that the method, function or procedure is never called.
 * `VOID` WithParameterValue(INPUT ParamName AS CHARACTER, INPUT ParamValue AS CHARACTER, INPUT Equal AS LOGICAL)
- * This method specifies a method, function or procedure parameter value that should, or should not (dependent on the Equal parameter), be encountered for calls to the method, function or procedure to be counted towards the overall expectation.
- * Parameter: ParamName (CHARACTER) - The name of the parameter to specify the value for. If a value for the parameter has already been specified, the value will be overwritten.
- * Parameter: ParamValue (CHARACTER) - The value of the parameter which should, or should not, be encountered.
- * Parameter: Equal (LOGICAL) - When `TRUE`, indicates that the value of the parameter should match the value specified in ParamValue in order for it to be counted. When not `TRUE`, indicates that the value of the parameter should not match the value specified in ParamValue in order for it to be counted.
+  * This method specifies a method, function or procedure parameter value that should, or should not (dependent on the Equal parameter), be encountered for calls to the method, function or procedure to be counted towards the overall expectation.
+  * Parameter: ParamName (CHARACTER) - The name of the parameter to specify the value for. If a value for the parameter has already been specified, the value will be overwritten.
+  * Parameter: ParamValue (CHARACTER) - The value of the parameter which should, or should not, be encountered.
+  * Parameter: Equal (LOGICAL) - When `TRUE`, indicates that the value of the parameter should match the value specified in ParamValue in order for it to be counted. When not `TRUE`, indicates that the value of the parameter should not match the value specified in ParamValue in order for it to be counted.
 * `VOID` WithParameterValue(INPUT ParamName AS CHARACTER, INPUT ParamValue AS CHARACTER)
- * This method specifies a method, function or procedure parameter value that should be encountered for calls to the method, function or procedure to be counted towards the overall expectation.
- * Ensure that this method is only called on parameters that are of a inbuilt primitive type (e.g. CHARACTER, INTEGER, DATETIME-TZ, etc) and is not used for BUFFER, TABLE or DATASET parameters.
- * Parameter: ParamName (CHARACTER) - The name of the parameter to specify the value for. If a value for the parameter has already been specified, the value will be overwritten.
- * Parameter: ParamValue (CHARACTER) - The value of the parameter which should be encountered.
+  * This method specifies a method, function or procedure parameter value that should be encountered for calls to the method, function or procedure to be counted towards the overall expectation.
+  * Ensure that this method is only called on parameters that are of a inbuilt primitive type (e.g. CHARACTER, INTEGER, DATETIME-TZ, etc) and is not used for BUFFER, TABLE or DATASET parameters.
+  * Parameter: ParamName (CHARACTER) - The name of the parameter to specify the value for. If a value for the parameter has already been specified, the value will be overwritten.
+  * Parameter: ParamValue (CHARACTER) - The value of the parameter which should be encountered.
 * `VOID` WithParameterValueNot(INPUT ParamName AS CHARACTER, INPUT ParamValue AS CHARACTER)
- * This method specifies a method, function or procedure parameter value that should not be encountered for calls to the method, function or procedure to be counted towards the overall expectation.
- * Parameter: ParamName (CHARACTER) - The name of the parameter to specify the value for. If a value for the parameter has already been specified, the value will be overwritten.
- * Parameter: ParamValue (CHARACTER) - The value of the parameter which should not be encountered.
+  * This method specifies a method, function or procedure parameter value that should not be encountered for calls to the method, function or procedure to be counted towards the overall expectation.
+  * Parameter: ParamName (CHARACTER) - The name of the parameter to specify the value for. If a value for the parameter has already been specified, the value will be overwritten.
+  * Parameter: ParamValue (CHARACTER) - The value of the parameter which should not be encountered.
